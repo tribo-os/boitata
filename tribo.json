@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "uuid": "a72ba797-4f81-462b-8d34-e50cecdf6cc5",
+  "id": "tribo-os--a72ba7974f81462b8d34e50cecdf6cc5",
+  "nome": "Boitatá",
+  "versao": "0.1.0",
+  "categoria": "Multimídia",
+  "descricao": "reprodutor de vídeo do Tribo OS. Prévia experimental com recursos de demonstração.",
+  "licenca": "BSD-2-Clause",
+  "entrada": "index.html",
+  "modulo": null,
+  "servicos": [
+    "video.player"
+  ],
+  "dependencias": [],
+  "permissoes": [],
+  "tipo": "web"
+}
